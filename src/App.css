@@ -273,7 +273,7 @@ header {
 
 /* Contact */
 .contact-card {
-  background-color: var(--color-card-2);
+  background-color: var(--color-card-3);
 
   .contact-list {
     display: flex;
@@ -295,7 +295,7 @@ header {
 
       label {
         display: block;
-        background-color: var(--color-card-2);
+        background-color: var(--color-card-3);
         border-radius: 4px;
         margin-inline: auto;
         padding: 0.25rem 0.5rem;
@@ -331,7 +331,7 @@ header {
       width: max-content;
       padding: 0.5rem 1rem;
       border-radius: 12px;
-      background-color: var(--color-card-3);
+      background-color: var(--color-card-2);
 
       visibility: hidden;
       opacity: 0;
@@ -490,7 +490,7 @@ header {
           position: absolute;
           top: 0.2rem;
           padding: 0.4rem;
-          transition: opacity 300ms;
+          transition: opacity 200ms;
           --_inline-pos: -1rem;
 
           &.left-button {
